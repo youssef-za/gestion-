@@ -1,0 +1,25 @@
+# Compiled class files
+*.class
+bin/
+out/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+*.swp
+*.swo
+*~
+
+# Libraries (à ajouter manuellement)
+lib/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+

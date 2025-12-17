@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch Main",
+            "request": "launch",
+            "mainClass": "com.hotel.Main",
+            "projectName": "reservation hotel java",
+            "classPaths": [
+                "${workspaceFolder}/lib/*.jar"
+            ]
+        }
+    ]
+}
+
